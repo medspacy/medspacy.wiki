@@ -14,6 +14,6 @@ Here are the steps for preparing a medspacy release:
 
 `python setup.py sdist`
 
-5. Run this to publish as long as you have the password for PyPI (when asked for the password, copy it and then paste it right-click since Ctrl+V will add a newline and fail validation:
+5. Run this to publish as long as you have the password for PyPI.  When asked for the password, copy it and then paste it right-click since Ctrl+V will add a newline and fail validation:
 
 `twine upload dist/*`
