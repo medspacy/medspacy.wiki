@@ -5,4 +5,4 @@
 5. Start a pull request from "develop" to "main"
 6. run "Upload Python Package" workflow
 7. run "manual_test_pip" workflow
-8. create a tag named with corresponding version on main branch, and push the tag
+8. create a tag named with corresponding version on main branch, and push the tag. This will trigger the workflow "Build Release" to publish a release on github (https://github.com/medspacy/medspacy/releases).
