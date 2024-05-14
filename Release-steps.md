@@ -5,3 +5,4 @@
 5. Start a pull request from "develop" to "main"
 6. run "Upload Python Package" workflow
 7. run "manual_test_pip" workflow
+8. create a tag named with corresponding version on main branch, and push the tag
