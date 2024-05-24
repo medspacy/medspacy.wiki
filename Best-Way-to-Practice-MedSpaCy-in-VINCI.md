@@ -3,6 +3,8 @@
 
 ## Suggestion
 * Suggest changes to the window function and DocConsumer
+* Update window function to take in a different number of tokens in each direction. Currently it takes (int, left=True, right=True), and it will get the same number of tokens in each direction. I would prefer if it took in (left=int, right=int).
+* DocConsumer does not output sent.text and window().text. For my project, I created custom attributes "AnchoredSentence" and "Snippet" in order to output these to the database with the DocConsumer. Consider updating the code so this extra step is unnecessary. 
 
 
 ## Other Useful notebooks
